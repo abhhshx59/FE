@@ -4,7 +4,8 @@ import Menu from "./Pages/Menu";
 import Offers from "./Pages/Offer";
 import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
-import CheckOut from "./Pages/CheckOut";        
+import CheckOut from "./Pages/CheckOut";
+import Login from "./Pages/Lp"        
 
 
 
@@ -18,6 +19,7 @@ function App() {
         <Route path="Orders" element={<Orders/>}/>
         <Route path="/Cart" element={<Cart/>}/>
         <Route path="/CheckOut" element={<CheckOut/>}/>
+        <Route path="/Login" elment={<Login/>}/>
       </Routes>
     </BrowserRouter>
   );

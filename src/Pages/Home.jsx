@@ -9,7 +9,9 @@ export default function Home() {
   return (
     <div class="main">
       <div class="navbar">
-        <h1>Foodie Express</h1>
+        <Link to="/" className="logo">
+          <h1>FoodieExpress</h1>
+        </Link>
         <div class="nav-links">
           <Link to="/">Home</Link>
           <Link to="/Menu">Menu</Link>
@@ -19,7 +21,7 @@ export default function Home() {
               <Link to="#">
                 <FaSearch className="ui" /> 
               </Link>
-              <Link to="/Orders">
+              <Link to="/Login">
                 <FaUser className="ui"/>
               </Link>
               <Link to="/Cart">
