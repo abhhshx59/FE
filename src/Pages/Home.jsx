@@ -1,14 +1,10 @@
 import foodImg from "../assets/menu.svg";
-import reactLogo from "../assets/react.svg";
-import lens from "../assets/magnifying-glass.svg";
-import usericon from "../assets/user.svg";
-import gi from "../assets/grocery-store.svg";
 import wi from "../assets/warranty.svg";
 import sco from "../assets/delivery-man.svg";
 import stamp from "../assets/stamp.svg";
 import "./Home.css";
 import { Link } from "react-router-dom";
-
+import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
 export default function Home() {
   return (
     <div class="main">
@@ -19,15 +15,17 @@ export default function Home() {
           <Link to="/Menu">Menu</Link>
           <Link to="/Offers">Offers</Link>
           <Link to="/Orders">Orders</Link>
+          <div class="nav-icons">
               <Link to="#">
-              <img src={lens} alt="Search Icon" class="ui" />
+                <FaSearch className="ui" /> 
               </Link>
               <Link to="/Orders">
-              <img src={usericon} alt="User Icon" class="ui" />
+                <FaUser className="ui"/>
               </Link>
               <Link to="/Cart">
-              <img src={gi} alt="Grocery Store Icon" class="ui" />
+                <FaShoppingCart className="ui" />
               </Link>
+          </div>
         </div>
       </div>
       <div class="wg">
@@ -99,8 +97,3 @@ export default function Home() {
     </div>
   );
 }
-
-
-
-
-
