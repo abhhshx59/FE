@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./Pages/Home";
-import Menus from "./Pages/Menu";
+import Menu from "./Pages/Menu";
 import Offers from "./Pages/Offer";
 import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
@@ -13,7 +13,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route path="/Menus" element={<Menus/>} /> 
+        <Route path="/Menu" element={<Menu/>} /> 
         <Route path="/Offers" element={<Offers/>}/>
         <Route path="Orders" element={<Orders/>}/>
         <Route path="/Cart" element={<Cart/>}/>

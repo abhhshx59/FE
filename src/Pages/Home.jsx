@@ -16,16 +16,16 @@ export default function Home() {
         <h1>Foodie Express</h1>
         <div class="nav-links">
           <Link to="/">Home</Link>
-          <Link to="/menus">Menu</Link>
-          <Link to="Offers">Offers</Link>
-          <Link to="Orders">Orders</Link>
+          <Link to="/Menu">Menu</Link>
+          <Link to="/Offers">Offers</Link>
+          <Link to="/Orders">Orders</Link>
               <Link to="#">
               <img src={lens} alt="Search Icon" class="ui" />
               </Link>
-              <Link to="Orders">
+              <Link to="/Orders">
               <img src={usericon} alt="User Icon" class="ui" />
               </Link>
-              <Link to="Cart">
+              <Link to="/Cart">
               <img src={gi} alt="Grocery Store Icon" class="ui" />
               </Link>
         </div>
@@ -60,7 +60,7 @@ export default function Home() {
           <h2>Noodles</h2>
         </div>
         <div class="i5">
-          <h2>View All</h2>
+          <Link to="/Menu">View All</Link>
         </div>
       </div>
       <div class="features">
