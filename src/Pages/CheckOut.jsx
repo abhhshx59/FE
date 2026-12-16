@@ -1,6 +1,10 @@
 import "./CheckOut.css";
 import { Link } from "react-router-dom";
 import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
+import { FaLocationDot } from "react-icons/fa6";
+import { TiCreditCard } from "react-icons/ti";
+import { IoIosLock } from "react-icons/io";
+
 
 
 export default function CheckOut() {
@@ -33,10 +37,24 @@ export default function CheckOut() {
           </h4>
           <div class="Hbox">
             <div class="L">
+              <div class="fl">
+                <FaLocationDot class="ui" />
+                <h4>Delivery Address</h4>
+              </div>
+              <div class="pt">
+                <TiCreditCard class="ui" />
+                <h4>Payment Method</h4>
+              </div>
 
             </div>
             <div class="R">
-              
+              <h4>Order Summary</h4>
+              <div class="PO">
+                <button>
+                <IoIosLock class="ui" />
+                <span>Place Order</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>

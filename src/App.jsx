@@ -14,12 +14,12 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home/>} />
-        <Route path="/Menu" element={<Menu/>} /> 
+        <Route path="/M enu" element={<Menu/>} /> 
         <Route path="/Offers" element={<Offers/>}/>
         <Route path="Orders" element={<Orders/>}/>
         <Route path="/Cart" element={<Cart/>}/>
         <Route path="/CheckOut" element={<CheckOut/>}/>
-        <Route path="/Login" elment={<Login/>}/>
+        <Route path="/Login" element={<Login/>}/>
       </Routes>
     </BrowserRouter>
   );

@@ -7,3 +7,9 @@
 h1{
     color: beige;
 }
+
+
+.counter {
+    display: flex;
+    gap: 6px;
+}
