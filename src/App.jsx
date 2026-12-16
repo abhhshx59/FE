@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./Pages/Home";
 import Menu from "./Pages/Menu";
+import ProductDetails from "./Pages/ProductDetails";
 import Offers from "./Pages/Offer";
 import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
@@ -20,6 +21,7 @@ function App() {
         <Route path="/Cart" element={<Cart/>}/>
         <Route path="/CheckOut" element={<CheckOut/>}/>
         <Route path="/Login" elment={<Login/>}/>
+        <Route path="/ProductDetails" element={<ProductDetails />} />
       </Routes>
     </BrowserRouter>
   );

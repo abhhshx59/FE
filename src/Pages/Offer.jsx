@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FaTag } from "react-icons/fa";
 import "./Offer.css";
 
+const OFFER_TABS = ["All Offers", "Flat OFF"];
 
 const OFFERS = [
   {

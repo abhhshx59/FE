@@ -184,11 +184,13 @@ export default function Menu() {
                 </button>
               </div>
 
-              <div className="food-img-wrap">
+              <Link to="/ProductDetails" state={{ product: item }} className="food-link">
+               <div className="food-img-wrap">
                 <img src={item.img} alt={item.name} />
               </div>
 
-              <h3 className="food-name">{item.name}</h3>
+                <h3 className="food-name">{item.name}</h3>
+              </Link>
               <p className="food-rating">
                 <FaStar className="star-icon" />
                 <span>
