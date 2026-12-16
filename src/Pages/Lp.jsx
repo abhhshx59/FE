@@ -6,8 +6,14 @@ export default function Login() {
     <div class="lp">
       <div class="l">
         <h1>LOGIN</h1>
+        <div className="Cred">
+          <h3>SIGN IN</h3>
+          <div className="uid">
+            <h4>User ID:</h4>
+            
+          </div>
+        </div>
 
-        <Counter />
       </div>
     </div>
   );

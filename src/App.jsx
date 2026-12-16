@@ -5,7 +5,12 @@ import Offers from "./Pages/Offer";
 import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
 import CheckOut from "./Pages/CheckOut";
-import Login from "./Pages/Lp"        
+import Login from "./Pages/Lp"    
+import"./App.css" 
+  
+<style>
+@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Slackey&display=swap');
+</style> 
 
 
 
