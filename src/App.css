@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'Google Sans';
+  src: url('../../resources/fonts/GoogleSans.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Google Sans';
+  src: url('../../resources/fonts/GoogleSans-Italic.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+
+
+}
+.logo h1{
+     
+  font-family: "Slackey", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    background-image: linear-gradient(90deg, #d10505, #f7b801);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+}
+.main{
+    font-family: 'Google Sans', sans-serif;
+    font : normal 'Google Sans', sans-serif;
+    padding: 8px 72px;
+    background: linear-gradient(white,rgb(230, 240, 173));
+}
+* {
+    margin: 0;padding: 0;
+    background-color:linear;
+    font-family: "Google Sans", sans-serif;
+}

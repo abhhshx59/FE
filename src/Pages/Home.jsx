@@ -6,6 +6,9 @@ import "./Home.css";
 import { Link } from "react-router-dom";
 import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
 export default function Home() {
+
+
+
   return (
     <div class="main">
       <div class="navbar">
@@ -26,6 +29,7 @@ export default function Home() {
               </Link>
               <Link to="/Cart">
                 <FaShoppingCart className="ui" />
+                
               </Link>
           </div>
         </div>

@@ -18,5 +18,62 @@
 .Headtag h2{
     color:rgb(49, 48, 48);
     font-size: 42px;
+}
+.Hbox{
+    padding:auto;
+    display: grid;
+   grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
 
+   
+
+}
+.fl{
+   display: flex;
+   justify-content: flex-start;
+   gap: 7px;
+
+}
+.fl h4{
+    font-size: 26px;
+}
+.ui {
+    margin: auto 5px;
+    height: 30px;
+    width: 30px;
+}
+.pt{
+    display: flex;
+   justify-content: flex-start;
+   gap: 7px;
+}
+.pt h4{
+    font-size: 26px;
+
+}
+.R{
+    border-color: aqua;
+    box-sizing:border-box;
+    border-radius: 12px;
+    min-height: 350px;
+    min-width: 250px;
+    background-color: rgb(198, 198, 160);
+}
+.R h4{
+    font-size: 26px;
+    padding:20px 220px 330px 20px;
+
+}
+.PO     {
+    display: flex;
+    justify-content:center;
+    padding: 320px auto 20px auto;
+    min-width: 80px;
+    min-height: 50px;
+    border: none;
+    border-radius: 12px;
+    align-items: center;
+}
+.PO button{
+    background-color: #f7b801;
 }

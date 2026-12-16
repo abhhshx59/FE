@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Google Sans';
+  src: url('../../resources/fonts/GoogleSans.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Google Sans';
+  src: url('../../resources/fonts/GoogleSans-Italic.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+
+
+}
+.button {
+    width: 100px;
+    height: 40px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(255, 161, 0);
+    color: white;
+    font-family: 'Google Sans', sans-serif;
+    font : normal 'Google Sans', sans-serif;
+}
