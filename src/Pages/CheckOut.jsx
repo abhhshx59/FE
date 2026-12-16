@@ -2,6 +2,7 @@ import "./CheckOut.css";
 import { Link } from "react-router-dom";
 import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
 
+
 export default function CheckOut() {
   return (
     <div class="main">
@@ -22,6 +23,21 @@ export default function CheckOut() {
               <Link to="/Cart">
                 <FaShoppingCart className="ui" />
               </Link>
+          </div>
+        </div>
+      </div>
+      <div class="Body">
+        <div class="Headtag">
+          <h2>Checkout</h2>
+          <h4>Complete your order details
+          </h4>
+          <div class="Hbox">
+            <div class="L">
+
+            </div>
+            <div class="R">
+              
+            </div>
           </div>
         </div>
       </div>
