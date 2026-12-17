@@ -4,6 +4,8 @@ import stamp from "../assets/stamp.svg";
 import "./Home.css";
 import { Link } from "react-router-dom";
 import Hero from "../components/hero";
+import ItemCard from "../components/HomeItemCard";
+import Burg from 
 
 export default function Home() {
 
@@ -14,6 +16,7 @@ export default function Home() {
       <Hero/>
       <div className="explore">
         <h4>Explore Our Menu</h4>
+          <ItemCard img={}>Burger</ItemCard>
         <div className="i1">
           <h2>Burger</h2>
         </div>
