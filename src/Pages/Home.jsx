@@ -1,9 +1,9 @@
-import foodImg from "../assets/menu.svg";
 import wi from "../assets/warranty.svg";
 import sco from "../assets/delivery-man.svg";
 import stamp from "../assets/stamp.svg";
 import "./Home.css";
 import { Link } from "react-router-dom";
+import Hero from "../components/hero";
 
 export default function Home() {
 
@@ -11,22 +11,7 @@ export default function Home() {
 
   return (
     <div className="main">
-      
-      <div className="wg">
-        <div className="l">
-          <h2>Order your favorite food in minutes</h2>
-          <h3>
-            Delicious Food <br /> Delivered to <br /> your Doorstep
-          </h3>
-          <p>
-            Explore a wide variety of meals from our kitchen and delivered fresh
-            and fast
-          </p>
-        </div>
-        <div className="r">
-          <img src={foodImg} alt="Food Image" className="fi" />
-        </div>
-      </div>
+      <Hero/>
       <div className="explore">
         <h4>Explore Our Menu</h4>
         <div className="i1">
