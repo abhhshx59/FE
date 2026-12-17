@@ -4,38 +4,16 @@ import sco from "../assets/delivery-man.svg";
 import stamp from "../assets/stamp.svg";
 import "./Home.css";
 import { Link } from "react-router-dom";
-import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
+
 export default function Home() {
 
 
 
   return (
-    <div class="main">
-      <div class="navbar">
-        <Link to="/" className="logo">
-          <h1>FoodieExpress</h1>
-        </Link>
-        <div class="nav-links">
-          <Link to="/">Home</Link>
-          <Link to="/Menu">Menu</Link>
-          <Link to="/Offers">Offers</Link>
-          <Link to="/Orders">Orders</Link>
-          <div class="nav-icons">
-              <Link to="#">
-                <FaSearch className="ui" /> 
-              </Link>
-              <Link to="/Login">
-                <FaUser className="ui"/>
-              </Link>
-              <Link to="/Cart">
-                <FaShoppingCart className="ui" />
-                
-              </Link>
-          </div>
-        </div>
-      </div>
-      <div class="wg">
-        <div class="l">
+    <div className="main">
+      
+      <div className="wg">
+        <div className="l">
           <h2>Order your favorite food in minutes</h2>
           <h3>
             Delicious Food <br /> Delivered to <br /> your Doorstep
@@ -45,47 +23,47 @@ export default function Home() {
             and fast
           </p>
         </div>
-        <div class="r">
-          <img src={foodImg} alt="Food Image" class="fi" />
+        <div className="r">
+          <img src={foodImg} alt="Food Image" className="fi" />
         </div>
       </div>
-      <div class="explore">
+      <div className="explore">
         <h4>Explore Our Menu</h4>
-        <div class="i1">
+        <div className="i1">
           <h2>Burger</h2>
         </div>
-        <div class="i2">
+        <div className="i2">
           <h2>Pizza</h2>
         </div>
-        <div class="i3">
+        <div className="i3">
           <h2>Chicken</h2>
         </div>
-        <div class="i4">
+        <div className="i4">
           <h2>Noodles</h2>
         </div>
-        <div class="i5">
+        <div className="i5">
           <Link to="/Menu">View All</Link>
         </div>
       </div>
-      <div class="features">
-        <div class="f1">
-          <img src={wi} alt="Warranty Icon" class="fi" />
+      <div className="features">
+        <div className="f1">
+          <img src={wi} alt="Warranty Icon" className="fi" />
           <h3>Quality Assurance</h3>
           <p>
             We ensure that every meal is prepared with the highest quality
             ingredients and meets our strict standards.
           </p>
         </div>
-        <div class="f1">
-          <img src={sco} alt="Delivery Icon" class="fi" />
+        <div className="f1">
+          <img src={sco} alt="Delivery Icon" className="fi" />
           <h3>Fast Delivery</h3>
           <p>
             Enjoy your favorite meals delivered to your doorstep within minutes
             of ordering.
           </p>
         </div>
-        <div class="f1">
-          <img src={stamp} alt="Stamp Icon" class="fi" />
+        <div className="f1">
+          <img src={stamp} alt="Stamp Icon" className="fi" />
           <h3>Trusted Brand</h3>
           <p>
             With years of experience, we've built a reputation for delivering
@@ -93,13 +71,7 @@ export default function Home() {
           </p>
         </div>
       </div>
-      <div class="footer">
-        <p>&copy; 2024 Foodie Express. All rights reserved.</p>
-        <p>
-          Contact Us <br /> Email:foodiexpress@complaints.msc <br /> Phone: +91
-          9876543210
-        </p>
-      </div>
+    
     </div>
   );
 }

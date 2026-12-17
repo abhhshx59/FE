@@ -93,45 +93,6 @@ export default function Menu() {
 
   return (
     <div className="main">
-      <header className="navbar">
-        <Link to="/" className="logo">
-          <h1>FoodieExpress</h1>
-        </Link>
-
-        <nav className="nav-links">
-          <Link to="/" className={pathname === "/" ? "active" : ""}>
-            Home
-          </Link>
-          <Link to="/Menu" className={pathname.toLowerCase() === "/menu" ? "active" : ""}>
-            Menu
-          </Link>
-          <Link to="/Offers" className={pathname.toLowerCase() === "/offers" ? "active" : ""}>
-            Offers
-          </Link>
-          <Link to="/Orders" className={pathname.toLowerCase() === "/orders" ? "active" : ""}>
-            Orders
-          </Link>
-        </nav>
-
-        <div className="nav-icons">
-          <button
-            type="button"
-            className="icon-btn"
-            aria-label="Focus search"
-            onClick={() => document.getElementById("menu-search")?.focus()}
-          >
-            <FaSearch className="ui" />
-          </button>
-          <Link to="/Cart" className="icon-btn cart-link" aria-label="Cart">
-            <FaShoppingCart className="ui" />
-            {cartCount > 0 && <span className="cart-badge">{cartCount}</span>}
-          </Link>
-          <Link to="/Orders" className="icon-btn" aria-label="Account">
-            <FaUser className="ui" />
-          </Link>
-        </div>
-      </header>
-
       <div className="menu-header-row">
         <div>
           <h1 className="menu-title">Our Menu</h1>

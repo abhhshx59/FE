@@ -10,26 +10,6 @@ import { IoIosLock } from "react-icons/io";
 export default function CheckOut() {
   return (
     <div class="main">
-      <div class="navbar">
-        <h1>Foodie Express</h1>
-        <div class="nav-links">
-          <Link to="/">Home</Link>
-          <Link to="/Menu">Menu</Link>
-          <Link to="/Offers">Offers</Link>
-          <Link to="/Orders">Orders</Link>
-          <div class="nav-icons">
-              <Link to="#">
-                <FaSearch className="ui" /> 
-              </Link>
-              <Link to="/Orders">
-                <FaUser className="ui"/>
-              </Link>
-              <Link to="/Cart">
-                <FaShoppingCart className="ui" />
-              </Link>
-          </div>
-        </div>
-      </div>
       <div class="Body">
         <div class="Headtag">
           <h2>Checkout</h2>

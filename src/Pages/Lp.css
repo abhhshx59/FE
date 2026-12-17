@@ -6,7 +6,3 @@
 h1{
     color: rgb(124, 124, 113);
 }
-.counter {
-    display: flex;
-    gap: 6px;
-}

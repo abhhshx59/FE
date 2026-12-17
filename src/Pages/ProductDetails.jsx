@@ -7,17 +7,6 @@ export default function ProductDetails() {
   const product = location.state?.product;
   return (
     <div className="main">
-      <div className="navbar">
-        <h1>Foodie Express</h1>
-
-        <div className="nav-links">
-          <Link to="/">Home</Link>
-          <Link to="/Menu">Menu</Link>
-          <Link to="/Offers">Offers</Link>
-          <Link to="/Orders">Orders</Link>
-          <Link to="/Cart">Cart</Link>
-        </div>
-      </div>
 
       <div className="product_container">
         <div className="product_details">

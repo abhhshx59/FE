@@ -1,0 +1,11 @@
+.footer{
+    align-items: right;
+    margin: auto 50px auto auto;
+    color: #181818;
+    padding:75px 75px;
+    background: none;
+
+}
+.footer p{
+    font-size: 18px;
+}

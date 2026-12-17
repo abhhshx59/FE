@@ -1,4 +1,3 @@
-import Counter from "../components/Counter";
 import "./Lp.css";
 
 export default function Login() {
@@ -10,7 +9,7 @@ export default function Login() {
           <h3>SIGN IN</h3>
           <div className="uid">
             <h4>User ID:</h4>
-            
+            <txtbox/>
           </div>
         </div>
 
