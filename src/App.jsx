@@ -17,31 +17,21 @@ import AppLayout from "./components/layout/AppLayout";
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-<<<<<<< Updated upstream
-        <Route element={<AppLayout />}>
-          <Route path="/" element={<Home />} />
-          <Route path="/Menu" element={<Menu />} />
-          <Route path="/Offers" element={<Offers />} />
-          <Route path="Orders" element={<Orders />} />
-          <Route path="/Cart" element={<Cart />} />
-          <Route path="/CheckOut" element={<CheckOut />} />
-          <Route path="/ProductDetails" element={<ProductDetails/>}/>
-        </Route>
-        <Route path="/Login" elment={<Login />} />
-=======
-        <Route path="/" element={<Home/>} />
-        <Route path="/Menu" element={<Menu/>} /> 
-          <Route path="/ProductDetails" element={<ProductDetails />} />
-        <Route path="/Offers" element={<Offers/>}/>
-        <Route path="Orders" element={<Orders/>}/>
-        <Route path="/Cart" element={<Cart/>}/>
-        <Route path="/CheckOut" element={<CheckOut/>}/>
-        <Route path="/Login" elment={<Login/>}/>
->>>>>>> Stashed changes
-      </Routes>
-    </BrowserRouter>
+<BrowserRouter>
+  <Routes>
+    <Route element={<AppLayout />}>
+      <Route path="/" element={<Home />} />
+      <Route path="/Menu" element={<Menu />} />
+      <Route path="/ProductDetails" element={<ProductDetails />} />
+      <Route path="/Offers" element={<Offers />} />
+      <Route path="/Orders" element={<Orders />} />
+      <Route path="/Cart" element={<Cart />} />
+      <Route path="/CheckOut" element={<CheckOut />} />
+    </Route>
+
+    <Route path="/Login" element={<Login />} />
+  </Routes>
+</BrowserRouter>
   );
 }
 
