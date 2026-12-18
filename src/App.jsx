@@ -19,6 +19,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
+<<<<<<< Updated upstream
         <Route element={<AppLayout />}>
           <Route path="/" element={<Home />} />
           <Route path="/Menu" element={<Menu />} />
@@ -29,6 +30,16 @@ function App() {
           <Route path="/ProductDetails" element={<ProductDetails/>}/>
         </Route>
         <Route path="/Login" elment={<Login />} />
+=======
+        <Route path="/" element={<Home/>} />
+        <Route path="/Menu" element={<Menu/>} /> 
+          <Route path="/ProductDetails" element={<ProductDetails />} />
+        <Route path="/Offers" element={<Offers/>}/>
+        <Route path="Orders" element={<Orders/>}/>
+        <Route path="/Cart" element={<Cart/>}/>
+        <Route path="/CheckOut" element={<CheckOut/>}/>
+        <Route path="/Login" elment={<Login/>}/>
+>>>>>>> Stashed changes
       </Routes>
     </BrowserRouter>
   );
