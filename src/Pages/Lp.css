@@ -1,8 +1,145 @@
-.lp{
-    text-align: center;
-    background: linear-gradient(white,rgb(230, 240, 173));
 
+.login_page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 30px 80px;
+
+
+  /* Full page background image */
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0.25),
+    rgba(0, 0, 0, 0.25)
+  ), url("../assets/food.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
-h1{
-    color: rgb(124, 124, 113);
+
+/* Pop-up login card */
+.login_card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border: 2px solid white;
+  border-radius: 25px;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  animation: popup 0.6s ease;
+}
+
+/* Pop-up animation */
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.login_card h1 {
+  font-family: "Slackey", sans-serif;
+  text-align: center;
+  color: #c93616;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.login_card h1 span {
+  font-family: "Slackey", sans-serif;
+  color: #ff9900;
+}
+
+.login_card h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.login_subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.login_card form > label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 500;
+}
+
+.login_card form > input,
+.password_box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.password_box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding-right: 12px;
+}
+
+.password_box input {
+  border: none;
+}
+
+.password_box span {
+  cursor: pointer;
+  color: #c93616;
+}
+
+.login_options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  font-size: 13px;
+}
+
+.login_options a,
+.signup_text a {
+  color: #c93616;
+  text-decoration: none;
+}
+
+.login_btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #ffb938, #ff9c4c);
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.signup_text {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .login_card {
+    padding: 25px;
+  }
 }
