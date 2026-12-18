@@ -1,0 +1,26 @@
+
+.order_summary {
+  flex: 1;
+  padding: 25px;
+  background: #fff3e0;
+  border-radius: 15px;
+  height: fit-content;
+}
+
+.order_summary h2 {
+  color: #c93616;
+}
+
+.summary_details {
+  margin: 20px 0;
+}
+
+.checkout_btn {
+  background: linear-gradient(135deg, #ecc484, #ff9900);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}

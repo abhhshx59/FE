@@ -1,0 +1,82 @@
+
+.product_container {
+  padding: 50px 72px;
+  min-height: 500px;
+}
+
+.product_details {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  background: linear-gradient(135deg, #fff3e0, #e7e371);
+  padding: 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  margin: 20px auto;
+  max-width: 1250px;
+}
+
+.product_image {
+  flex: 1;
+}
+
+.product_image img {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.product_info {
+  flex: 1;
+}
+
+.product_info h2 {
+  font-size: 36px;
+  color: #c93616;
+}
+
+.price {
+  font-size: 28px;
+  color: #c93616;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.quantity button {
+  padding: 8px 15px;
+  cursor: pointer;
+  background-color: #ff7a00;
+  border-radius: 10px;
+}
+
+.add_cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #ecc484, #ff9900);
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.food-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+
+.cart_items {
+  flex: 2;
+  padding: 25px;
+  background: #fff3e0;
+  border-radius: 15px;
+}
+
+.cart_items h2 {
+  color: #c93616;
+  font-size: 28px;
+}
