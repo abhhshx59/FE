@@ -116,7 +116,7 @@
   margin: 0;
   font-size: 36px;
   font-weight: 700;
-  color: #161616;
+  color: hsl(0, 0%, 9%);
 }
 
 .menu-subtitle {

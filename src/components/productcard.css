@@ -1,11 +1,12 @@
 
 .product_container {
+  width: 100%;
   padding: 50px 72px;
   min-height: 500px;
 }
-
 .product_details {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 50px;
   align-items: center;
   background: linear-gradient(135deg, #fff3e0, #e7e371);
@@ -14,12 +15,13 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   margin: 20px auto;
   max-width: 1250px;
+  width: 100%;
 }
-
-.product_image {
-  flex: 1;
+.product_image,
+.product_info {
+  min-width: 0;
+  width: 100%;
 }
-
 .product_image img {
   width: 100%;
   max-width: 450px;
@@ -27,7 +29,6 @@
   object-fit: cover;
   border-radius: 15px;
 }
-
 .product_info {
   flex: 1;
 }
@@ -72,11 +73,5 @@
   padding: 12px 25px;
   border-radius: 6px;
   font-size: 16px;
-  cursor: pointer;
-}
-
-.food-link {
-  text-decoration: none;
-  color: inherit;
   cursor: pointer;
 }

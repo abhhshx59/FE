@@ -1,6 +1,8 @@
 .offers-page {
   padding: 28px 48px 60px;
   color: #1c1c1c;
+  background: transparent;
+  min-height: 650px;
 }
 
 .filter-pills {
@@ -109,7 +111,9 @@
   font-weight: 700;
   letter-spacing: 0.4px;
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
 }
 
 .coupon-box:hover {
@@ -120,4 +124,11 @@
   background: #ff7a00;
   border-style: solid;
   color: #ffffff;
+}
+.offers-page {
+  min-height: 100vh;
+  background-image: url("../assets/Pastel\ Pizza\ and\ Burger\ Backdrop.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }

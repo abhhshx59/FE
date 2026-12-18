@@ -31,14 +31,14 @@
   -webkit-text-fill-color: transparent;
 
 }
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: "Google Sans", sans-serif;
+.main{
+    font-family: 'Google Sans', sans-serif;
+    font : normal 'Google Sans', sans-serif;
+    padding: 8px 72px;
+    background: linear-gradient(white,rgb(230, 240, 173));
 }
-
-.app-layout {
-  width: 100%;
-  min-height: 100vh;
+* {
+    margin: 0;padding: 0;
+    background-color:linear;
+    font-family: "Google Sans", sans-serif;
 }
