@@ -92,7 +92,7 @@ export default function Menu() {
   });
 
   return (
-    <div className="main">
+    <div className="menu-page">
       <div className="menu-header-row">
         <div>
           <h1 className="menu-title">Our Menu</h1>
