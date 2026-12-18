@@ -4,16 +4,16 @@ import { Link } from 'react-router-dom';
 
 export default function Navbar() {
   return (
-    <div class="navbar">
+    <div className="navbar">
         <Link to="/" className="logo">
           <h1>FoodieExpress</h1>
         </Link>
-        <div class="nav-links">
+        <div className="nav-links">
           <Link to="/">Home</Link>
           <Link to="/Menu">Menu</Link>
           <Link to="/Offers">Offers</Link>
           <Link to="/Orders">Orders</Link>
-          <div class="nav-icons">
+          <div className="nav-icons">
               <Link to="#">
                 <FaSearch className="ui" /> 
               </Link>

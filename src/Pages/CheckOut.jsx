@@ -4,6 +4,7 @@ import { FaSearch, FaUser, FaShoppingCart } from "react-icons/fa";
 import { FaLocationDot } from "react-icons/fa6";
 import { TiCreditCard } from "react-icons/ti";
 import { IoIosLock } from "react-icons/io";
+import Payments from "../components/Payments";
 
 
 
@@ -22,8 +23,7 @@ export default function CheckOut() {
                 <h4>Delivery Address</h4>
               </div>
               <div class="pt">
-                <TiCreditCard class="ui" />
-                <h4>Payment Method</h4>
+                <Payments/>
               </div>
 
             </div>
