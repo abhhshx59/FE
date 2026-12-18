@@ -3,9 +3,11 @@ import wi from "../assets/warranty.svg";
 import sco from "../assets/delivery-man.svg";
 import stamp from "../assets/stamp.svg";
 import "./Home.css";
-import { Link } from "react-router-dom";
 import Hero from "../components/hero";
-import ItemCard from "../components/HomeItemCard";
+import HomeExplore from "../components/HomeExplore";
+import "./Home.css"
+
+
 
 export default function Home() {
   return (
@@ -14,26 +16,7 @@ export default function Home() {
 
       <div className="explore">
         <h4>Explore Our Menu</h4>
-
-        <div className="i1">
-          <h2>Burger</h2>
-        </div>
-
-        <div className="i2">
-          <h2>Pizza</h2>
-        </div>
-
-        <div className="i3">
-          <h2>Chicken</h2>
-        </div>
-
-        <div className="i4">
-          <h2>Noodles</h2>
-        </div>
-
-        <div className="i5">
-          <Link to="/Menu">View All</Link>
-        </div>
+        <HomeExplore/>
       </div>
 
       <div className="features">

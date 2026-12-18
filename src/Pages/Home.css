@@ -52,6 +52,7 @@ p{
     font : normal 'Google Sans', sans-serif;
     padding: 8px 72px;
     background: linear-gradient(white,rgb(230, 240, 173));
+    max-width: 1920px;
 }
 .navbar a{
     text-decoration: none;
@@ -136,8 +137,6 @@ f.l{
 
 }
 .i5 a{
-    text-decoration: none;
-    font-size: 30px;
-    color: #4b220b;
+    
 
 }
