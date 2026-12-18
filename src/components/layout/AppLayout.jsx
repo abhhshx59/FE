@@ -5,7 +5,7 @@ import Footer from '../footer'
 
 export default function AppLayout() {
   return (
-    <div>
+    <div className="app-layout">
         <Navbar/>
         <Outlet />
         <Footer/>

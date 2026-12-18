@@ -1,9 +1,11 @@
 body {
     margin: 0;
 }
-.main {
-    min-height: 100vh;
-    box-sizing: border-box;
+.cart-page {
+  width: 100%;
+  min-height: 70vh;
+  padding: 30px 72px;
+  background: linear-gradient(white, rgb(230, 240, 173));
 }
 .cart_container {
     min-height: 400px;

@@ -1,25 +1,28 @@
+
 import { Link } from "react-router-dom";
-import lens from "../assets/magnifying-glass.svg";
-import usericon from "../assets/user.svg";
-import gi from "../assets/grocery-store.svg";
 import "./Cart.css";
-import Navbar from "../components/Navbar";
 
 export default function Cart() {
   return (
-    <div class="main">
+    <div className="cart-page">
       <div className="cart_container">
         <h2>My Cart</h2>
 
         <div className="cart_content">
           <div className="cart_items">
             <h3>Your Items</h3>
+
             <div className="empty_cart">
               <h2>Your cart is empty!</h2>
-              <p>Looks like you haven't added anything to your cart yet.</p>
-              <button>Explore Menu</button>
+              <p>
+                Looks like you haven't added anything to your cart yet.
+              </p>
+              <Link to="/Menu">
+                <button>Explore Menu</button>
+              </Link>
             </div>
           </div>
+
           <div className="order_summary">
             <h3>Order Summary</h3>
 
