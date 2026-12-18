@@ -1,0 +1,7 @@
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    text-decoration: none;
+    font-size: 30px;
+    color: #4b220b;
+}
