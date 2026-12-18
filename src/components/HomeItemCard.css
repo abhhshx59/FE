@@ -1,4 +1,4 @@
-.ItemCard {
+.item-card {
   background-color: #fdf6ec; /* Soft cream background */
   border-radius: 16px;
   padding: 16px;
@@ -13,17 +13,17 @@
   transition: transform 0.2s ease;
 }
 
-.ItemCard:hover {
+.item-card:hover {
   transform: translateY(-4px);
 }
 
-.ItemCard img{
+.item-card img {
   width: 90px;
   height: 90px;
   object-fit: contain;
 }
 
-.ItemCard h4{
+.item-card h4 {
   margin: 0;
   font-size: 16px;
   font-weight: 700;

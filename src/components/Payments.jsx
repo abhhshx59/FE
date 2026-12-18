@@ -1,37 +1,36 @@
-import React from 'react'
-import "./Payments.css"
+import React from "react";
+import "./Payments.css";
 import { MdPayments } from "react-icons/md";
-import PaymentOption from './PaymentOption';
+import PaymentOption from "./PaymentOption";
 import { HiOutlineCash } from "react-icons/hi";
 import { MdOutlineQrCodeScanner } from "react-icons/md";
 import { FaCreditCard } from "react-icons/fa";
 
-
-
-
-
 export default function Payments() {
   return (
-    <div className='main'>
-        <div className='head'>
-            <MdPayments />
-            <h3>Payment Method</h3>
-        </div>
-        <div className='Options'>
-        <PaymentOption >
-            {<HiOutlineCash />}
-            Cash on Delivery (COD)
-             </PaymentOption>
+    <div className="main">
+      <div className="head">
+        <MdPayments />
+        <h3>Payment Method</h3>
+      </div>
+      <input type="radio" name="paymentmode" />
+      <div className="Options">
         <PaymentOption>
-        <MdOutlineQrCodeScanner />
-        UPI (Scan & Pay)
+          {<HiOutlineCash />}
+          Cash on Delivery (COD)
         </PaymentOption>
+        <input type="radio" name="paymentmode" />
         <PaymentOption>
-        <FaCreditCard />
-        Card / Net Banking
+          <MdOutlineQrCodeScanner />
+          UPI (Scan & Pay)
         </PaymentOption>
-        
-        </div>
+        <input type="radio" name="paymentmode" />
+        <PaymentOption>
+          <FaCreditCard />
+          Card / Net Banking
+        </PaymentOption>
+
+      </div>
     </div>
-  )
+  );
 }

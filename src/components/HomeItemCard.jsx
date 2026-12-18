@@ -1,9 +1,9 @@
 import "./HomeItemCard.css";
 
-export default function ItemCard({ image, children }) {
+export default function ItemCard({ img, children }) {
   return (
-    <div className="ItemCard">
-      <img src={image} className="img" />
+    <div className="item-card">
+      <img src={img} className="img" />
       <h4>{children}</h4>
     </div>
   );

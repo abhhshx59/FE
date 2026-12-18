@@ -16,8 +16,9 @@ export default function Home() {
 
       <div className="explore">
         <h4>Explore Our Menu</h4>
-        <HomeExplore/>
       </div>
+
+      <HomeExplore/>
 
       <div className="features">
         <div className="f1">

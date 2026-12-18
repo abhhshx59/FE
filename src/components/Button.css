@@ -1,25 +1,47 @@
-@font-face {
-  font-family: 'Google Sans';
-  src: url('../../resources/fonts/GoogleSans.ttf') format('truetype');
-  font-weight: 100 900;
-  font-style: normal;
+.btn {
+  border-radius: 15px;
+  border: none;
+  padding: 6px 20px;
+  cursor: pointer;
+  font-weight: 300px;
 }
 
-@font-face {
-  font-family: 'Google Sans';
-  src: url('../../resources/fonts/GoogleSans-Italic.ttf') format('truetype');
-  font-weight: 100 900;
-  font-style: italic;
-
-
+.btn-primary {
+  background-color: orange;
+  color: white;
 }
-.button {
-    width: 100px;
-    height: 40px;
-    border-radius: 15px;
-    border: none;
-    background-color: rgb(255, 161, 0);
-    color: white;
-    font-family: 'Google Sans', sans-serif;
-    font : normal 'Google Sans', sans-serif;
+.btn-primary:hover{
+  background-color: rgb(198, 129, 0);
+}
+.btn-secondary {
+  background-color: white;
+  color: orange;
+}
+
+.btn-success {
+  background-color: green;
+  color: white;
+}
+.btn-success:hover{
+  background-color:rgb(35, 194, 35) ;
+}
+
+.btn-danger {
+  background-color: red;
+  color: orange;
+}
+.btn-default{
+  background-color: rgb(162, 162, 162);
+  color: black;
+}
+
+.btn-large {
+  height: 60px;
+}
+
+.btn-medium {
+  height: 40px;
+}
+.btn-small {
+  height: 24px;
 }
