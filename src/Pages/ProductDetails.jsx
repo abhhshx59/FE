@@ -7,7 +7,6 @@ export default function ProductDetails() {
   const product = location.state?.product;
   return (
     <div className="main">
-
       <div className="product_container">
         <div className="product_details">
           <div className="product_image">
