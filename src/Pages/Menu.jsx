@@ -1,7 +1,15 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { FaSearch, FaUser, FaShoppingCart, FaStar, FaHeart, FaPlus } from "react-icons/fa";
+import {
+  FaSearch,
+  FaUser,
+  FaShoppingCart,
+  FaStar,
+  FaHeart,
+  FaPlus,
+} from "react-icons/fa";
 import "./menu.css";
+import SearchButton from "../components/SearchButton";
 
 const CATEGORIES = [
   "All Items",
@@ -102,14 +110,7 @@ export default function Menu() {
         </div>
 
         <div className="search-box">
-          <FaSearch className="search-input-icon" />
-          <input
-            id="menu-search"
-            type="text"
-            placeholder="Search for food..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-          />
+          <SearchButton />
         </div>
       </div>
 
@@ -121,7 +122,9 @@ export default function Menu() {
               <li key={cat}>
                 <button
                   type="button"
-                  className={selectedCategory === cat ? "cat-btn active" : "cat-btn"}
+                  className={
+                    selectedCategory === cat ? "cat-btn active" : "cat-btn"
+                  }
                   onClick={() => setSelectedCategory(cat)}
                 >
                   {cat}
@@ -145,10 +148,14 @@ export default function Menu() {
                 </button>
               </div>
 
-              <Link to="/ProductDetails" state={{ product: item }} className="food-link">
-               <div className="food-img-wrap">
-                <img src={item.img} alt={item.name} />
-              </div>
+              <Link
+                to="/ProductDetails"
+                state={{ product: item }}
+                className="food-link"
+              >
+                <div className="food-img-wrap">
+                  <img src={item.img} alt={item.name} />
+                </div>
 
                 <h3 className="food-name">{item.name}</h3>
               </Link>

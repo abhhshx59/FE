@@ -1,86 +1,80 @@
-
 @font-face {
-  font-family: 'Google Sans';
-  src: url('../../resources/fonts/GoogleSans.ttf') format('truetype');
+  font-family: "Google Sans";
+  src: url("../../resources/fonts/GoogleSans.ttf") format("truetype");
   font-weight: 100 900;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Google Sans';
-  src: url('../../resources/fonts/GoogleSans-Italic.ttf') format('truetype');
+  font-family: "Google Sans";
+  src: url("../../resources/fonts/GoogleSans-Italic.ttf") format("truetype");
   font-weight: 100 900;
   font-style: italic;
-
-
 }
-h1{
-    font-size: 45px;
-    color: #ff5e00;
+h1 {
+  font-size: 45px;
+  color: #ff5e00;
 }
-h2{
-    font-size: 20px;
-    color: #ff5e00;
+h2 {
+  font-size: 20px;
+  color: #ff5e00;
 }
-h3{
-    font-size: 56px;
-    color: #333;
+h3 {
+  font-size: 56px;
+  color: #333;
 }
-p{
-    font-size: 26px;
-    color: #666;
+p {
+  font-size: 26px;
+  color: #666;
 }
-.l{
-    text-align:left;
-    margin: auto 0px;
+.l {
+  text-align: left;
+  margin: auto 0px;
 }
 
-.main{
-    font-family: 'Google Sans', sans-serif;
-    font : normal 'Google Sans', sans-serif;
-    padding: 8px 72px;
-    background: linear-gradient(white,rgb(230, 240, 173));
-    max-width: 1920px;
+.f1 img {
+  width: 55px;
+  height: 55px;
 }
-.f1 img{
-    width: 55px;
-    height: 55px;
+f.l {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
-f.l{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 125px;
+  margin: 72px;
 }
-.features{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 125px;
-    margin: 72px;
+.features h3 {
+  font-size: 28px;
 }
-.features h3{
-    font-size: 28px;
+.features p {
+  font-size: 20px;
+  padding-top: 16px;
 }
-.features p{
-    font-size: 20px;
-    padding-top: 16px;
-
+.explore {
+  font-size: 30px;
+  color: #4b220b;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  margin: auto 25px;
 }
-.explore{
-    font-size: 30px;
-    color: #4b220b;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-    margin: auto 25px;
+.explore h4 {
+  grid-column: 1 / -1;
+  padding-bottom: 25px;
 }
-.explore h4{
-    grid-column: 1 / -1;
-    padding-bottom: 25px;
+.i1,
+.i2,
+.i3,
+.i4,
+.i5 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 }
-.i1 , .i2 , .i3 ,.i4 ,.i5{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-
+.i5 a {
 }
-.i5 a{
-    
-
+.mainHome {
+  background: linear-gradient(white, rgb(211, 223, 185));
+  padding: 3 %;
 }

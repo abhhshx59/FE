@@ -1,24 +1,21 @@
-
 import wi from "../assets/warranty.svg";
 import sco from "../assets/delivery-man.svg";
 import stamp from "../assets/stamp.svg";
 import "./Home.css";
 import Hero from "../components/hero";
 import HomeExplore from "../components/HomeExplore";
-import "./Home.css"
-
-
+import "./Home.css";
 
 export default function Home() {
   return (
-    <div className="main">
+    <div className="mainHome">
       <Hero />
 
       <div className="explore">
         <h4>Explore Our Menu</h4>
       </div>
 
-      <HomeExplore/>
+      <HomeExplore />
 
       <div className="features">
         <div className="f1">
@@ -51,4 +48,3 @@ export default function Home() {
     </div>
   );
 }
-

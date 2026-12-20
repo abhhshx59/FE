@@ -5,72 +5,7 @@
   background: linear-gradient(white, rgb(211, 223, 185));
   color: #1f1f1f;
   padding: 20px 48px 60px;
-}avbar a{
-    text-decoration: none;
-    color: #333;
-    gap: 12px;
 }
-.logo h1{
-     
-  font-family: "Slackey", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-    background-image: linear-gradient(90deg, #d10505, #f7b801);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-}
-.navbar link{
-    font-size: 25px;
-}
-.ui{
-    width: 24px;
-    height: 24px;
-    display: block;
-}
-.navbar{
-    display:grid;
-    grid-template-columns: 1fr auto 1fr;
-    border-radius: 13px;
-    padding: 30px 25px 45px 25px;
-    column-gap: 148px;
-}
-.navbar h1{
-    white-space:nowrap;
-    justify-self: start;
-    
-}
-.nav-links{
-    display: flex;
-    align-items: center;
-    justify-self: center;
-    gap: 15px;
-    font-size: 24px;
-
-}
-.nav-links a{
-    display: flex;
-    text-decoration: none;
-}
-.nav-icons{ 
-    justify-self:end;
-    display:flex;
-    align-items: center;
-    gap: 20px;
-    padding-left: 210px;
-}
-.nav-links a.active {
-  background: #ff7a00;
-  color: #fff;
-}
-
-.nav-icons {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
-
 .icon-btn {
   position: relative;
   background: none;
@@ -198,7 +133,10 @@
 }
 
 .food-card {
-  background:linear-gradient( rgba(255, 255, 255, 0.673),rgba(184, 210, 216, 0.65));
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.673),
+    rgba(184, 210, 216, 0.65)
+  );
   border: 1px solid #f2ece6;
   border-radius: 18px;
   padding: 16px;
@@ -292,12 +230,12 @@
     grid-template-columns: 1fr;
   }
   .menu-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  min-width: 0;
-  width: 100%;
-}
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    min-width: 0;
+    width: 100%;
+  }
 }
 .food-link {
   text-decoration: none;

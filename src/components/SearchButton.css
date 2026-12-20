@@ -1,0 +1,23 @@
+.SearchButton {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgb(223, 223, 223);
+  border: 1px solid #ece6df;
+  border-radius: 999px;
+  padding: 10px 18px;
+  min-width: 260px;
+}
+
+.SearchButton input-icon {
+  color: #8c8c8c;
+  font-size: 14px;
+}
+
+.SearchButton box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: transparent;
+}
