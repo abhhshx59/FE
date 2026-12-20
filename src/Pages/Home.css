@@ -58,7 +58,7 @@ f.l {
   color: #4b220b;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  margin: auto 25px;
+  margin: auto 4%;
 }
 .explore h4 {
   grid-column: 1 / -1;

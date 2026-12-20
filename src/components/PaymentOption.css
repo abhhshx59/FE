@@ -1,11 +1,7 @@
-.opt{
-    display: flex;
-    justify-content: space-between;
-    white-space: nowrap;
+.opt {
+  display: flex;
+  justify-content: space-between;
 }
-.opt img{
-    align-items: center;
-}
-.fl{
-    display: block;
+.opt img {
+  align-items: center;
 }

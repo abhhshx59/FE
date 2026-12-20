@@ -1,4 +1,3 @@
-
 .login_page {
   min-height: 100vh;
   width: 100%;
@@ -7,12 +6,10 @@
   align-items: center;
   padding: 30px 80px;
 
-
   /* Full page background image */
-  background-image: linear-gradient(
-    rgba(0, 0, 0, 0.25),
-    rgba(0, 0, 0, 0.25)
-  ), url("../assets/food.png");
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url("../assets/food.png");
 
   background-size: cover;
   background-position: center;
@@ -55,7 +52,12 @@
 .login_card h1 {
   font-family: "Slackey", sans-serif;
   text-align: center;
-  color: #c93616;
+  font-style: normal;
+  background-image: linear-gradient(90deg, #d10505, #f7b801);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
   font-size: 30px;
   margin-bottom: 30px;
 }

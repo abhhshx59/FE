@@ -3,9 +3,12 @@ import foodImg from "../assets/menu.svg";
 import Button from "./Button";
 import "./hero.css";
 import Navbar from "./Navbar";
+import { Link } from "react-router-dom";
 
 export default function Hero() {
-  function navigateToOrderPage() {}
+  function navigateToOrderPage() {
+    <Link to="/Menu"></Link>;
+  }
 
   return (
     <div className="wg">
@@ -19,13 +22,15 @@ export default function Hero() {
           and fast
         </p>
         <div className="heroButtons">
-          <Button onAction={navigateToOrderPage}  variation="success">
+          <Button onAction={navigateToOrderPage} variation="success">
             <span className="orderbtn">
               <span>Order Now</span>
               <FaArrowRight />
             </span>
           </Button>
-          <Button onAction="/Menu" variation="default">View Menu</Button>
+          <Button onAction={navigateToOrderPage} variation="default">
+            View Menu
+          </Button>
         </div>
       </div>
       <div className="r">

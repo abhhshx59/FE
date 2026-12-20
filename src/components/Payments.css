@@ -1,20 +1,23 @@
-.main{
-    display:block;
-
+.main {
+  display: block;
 }
-.options{
-    display:flex;
-    justify-content: center;
+.Options {
+  display: flex;
+  flex-direction: column;
 }
-.head
-{
-    display:flex;
-    justify-content: center;
-    font-size: 36px;
-    gap: 10px;
-    align-items: left;
-    padding-bottom: 30px;
+.head {
+  display: flex;
+  justify-content: start;
+  font-size: 36px;
+  gap: 10px;
+  align-items: left;
+  padding-bottom: 30px;
 }
-h3{
-    font-size: 34px;
+h3 {
+  font-size: 34px;
+}
+.optn {
+  display: flex;
+  justify-content: flex-start;
+  gap: 16px;
 }

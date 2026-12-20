@@ -13,23 +13,29 @@ export default function Payments() {
         <MdPayments />
         <h3>Payment Method</h3>
       </div>
-      <input type="radio" name="paymentmode" />
-      <div className="Options">
-        <PaymentOption>
-          {<HiOutlineCash />}
-          Cash on Delivery (COD)
-        </PaymentOption>
-        <input type="radio" name="paymentmode" />
-        <PaymentOption>
-          <MdOutlineQrCodeScanner />
-          UPI (Scan & Pay)
-        </PaymentOption>
-        <input type="radio" name="paymentmode" />
-        <PaymentOption>
-          <FaCreditCard />
-          Card / Net Banking
-        </PaymentOption>
 
+      <div className="Options">
+        <div className="optn">
+          <input type="radio" name="paymentmode" />
+          <PaymentOption>
+            {<HiOutlineCash />}
+            Cash on Delivery (COD)
+          </PaymentOption>
+        </div>
+        <div className="optn">
+          <input type="radio" name="paymentmode" />
+          <PaymentOption>
+            <MdOutlineQrCodeScanner />
+            UPI (Scan & Pay)
+          </PaymentOption>
+        </div>{" "}
+        <div className="optn">
+          <input type="radio" name="paymentmode" />
+          <PaymentOption>
+            <FaCreditCard />
+            Card / Net Banking
+          </PaymentOption>
+        </div>
       </div>
     </div>
   );

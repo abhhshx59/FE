@@ -5,8 +5,7 @@ import { FaLocationDot } from "react-icons/fa6";
 import { TiCreditCard } from "react-icons/ti";
 import { IoIosLock } from "react-icons/io";
 import Payments from "../components/Payments";
-
-
+import Button from "../components/Button";
 
 export default function CheckOut() {
   return (
@@ -14,32 +13,32 @@ export default function CheckOut() {
       <div class="Body">
         <div class="Headtag">
           <h2>Checkout</h2>
-          <h4>Complete your order details
-          </h4>
+          <p>Complete your order details</p>
           <div class="Hbox">
             <div class="L">
               <div class="fl">
-                <FaLocationDot class="ui" />
-                <h4>Delivery Address</h4>
+                <div className="Delivery-head">
+                  <FaLocationDot />
+                  <h3>Delivery Address</h3>
+                </div>
               </div>
               <div class="pt">
-                <Payments/>
+                <Payments />
               </div>
-
             </div>
             <div class="R">
               <h4>Order Summary</h4>
-              <div class="PO">
-                <button>
-                <IoIosLock class="ui" />
-                <span>Place Order</span>
-                </button>
-              </div>
+              <Button className="placeOrder" size="large" variation="primary">
+                <span className="pO-Icon">
+                  {<IoIosLock />}
+                  <span>Place Order</span>
+                </span>
+              </Button>
             </div>
           </div>
         </div>
       </div>
-            <div class="footer">
+      <div class="footer">
         <p>&copy; 2024 Foodie Express. All rights reserved.</p>
         <p>
           Contact Us <br /> Email:foodiexpress@complaints.msc <br /> Phone: +91
