@@ -1,0 +1,28 @@
+.successPage {
+  max-width: 1280px;
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(7, 187, 61);
+  border-radius: 14px;
+  gap: 12px;
+  padding: 42px;
+  margin: auto;
+}
+
+.pText {
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pIcon {
+  color: rgb(255, 255, 255);
+  width: 64px;
+  height: 64px;
+}

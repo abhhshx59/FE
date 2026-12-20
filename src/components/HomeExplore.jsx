@@ -1,17 +1,12 @@
 import ItemCard from "./HomeItemCard";
 import Burg from "../assets/menu.svg";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "./HomeExplore.css";
-
-export function GoToMenu() {
-  return (
-    <div>
-      <Link to="/Menu" />
-    </div>
-  );
-}
+import Button from "./Button";
 
 export default function HomeExplore() {
+  const navigate = useNavigate();
+
   return (
     <div className="hexplore">
       <ItemCard img={Burg}>Burger</ItemCard>
@@ -20,7 +15,9 @@ export default function HomeExplore() {
       <ItemCard img={Burg}>Noodles</ItemCard>
       <ItemCard img={Burg}>Biriyani</ItemCard>
       <ItemCard img={Burg}>Drrinks</ItemCard>
-      <ItemCard img={Burg} onClick={GoToMenu}></ItemCard>
+      <ItemCard img={Burg}>
+        <Button onAction={() => navigate("/Menu")}></Button>
+      </ItemCard>
     </div>
   );
 }

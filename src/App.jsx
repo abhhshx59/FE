@@ -7,6 +7,7 @@ import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
 import CheckOut from "./Pages/CheckOut";
 import Login from "./Pages/Lp";
+import Success from "./Pages/Success";
 import "./App.css";
 import AppLayout from "./components/layout/AppLayout";
 
@@ -17,21 +18,22 @@ import AppLayout from "./components/layout/AppLayout";
 
 function App() {
   return (
-<BrowserRouter>
-  <Routes>
-    <Route element={<AppLayout />}>
-      <Route path="/" element={<Home />} />
-      <Route path="/Menu" element={<Menu />} />
-      <Route path="/ProductDetails" element={<ProductDetails />} />
-      <Route path="/Offers" element={<Offers />} />
-      <Route path="/Orders" element={<Orders />} />
-      <Route path="/Cart" element={<Cart />} />
-      <Route path="/CheckOut" element={<CheckOut />} />
-    </Route>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<AppLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/Menu" element={<Menu />} />
+          <Route path="/ProductDetails" element={<ProductDetails />} />
+          <Route path="/Offers" element={<Offers />} />
+          <Route path="/Orders" element={<Orders />} />
+          <Route path="/Cart" element={<Cart />} />
+          <Route path="/CheckOut" element={<CheckOut />} />
+          <Route path="/Success" element={<Success />} />
+        </Route>
 
-    <Route path="/Login" element={<Login />} />
-  </Routes>
-</BrowserRouter>
+        <Route path="/Login" element={<Login />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
