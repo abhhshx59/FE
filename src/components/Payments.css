@@ -1,23 +1,74 @@
-.main {
-  display: block;
+.payments-section {
+  margin-top: 28px;
 }
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+
+.head h3 {
+  margin: 0;
+}
+
 .Options {
   display: flex;
   flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
 }
-.head {
-  display: flex;
-  justify-content: start;
-  font-size: 36px;
-  gap: 10px;
-  align-items: left;
-  padding-bottom: 30px;
-}
-h3 {
-  font-size: 34px;
-}
+
 .optn {
   display: flex;
-  justify-content: flex-start;
-  gap: 16px 16px;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 14px 20px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.optn:hover {
+  border-color: #f6a623;
+}
+
+.optn.selected {
+  border-color: #f6a623;
+  background-color: #fff9f0;
+  box-shadow: 0 4px 12px rgba(246, 166, 35, 0.15);
+}
+
+.optn-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 15px;
+  color: #313030;
+}
+
+.payment-icon {
+  font-size: 20px;
+  color: #f6a623;
+  flex-shrink: 0;
+}
+.payment-Icon {
+  width: 30px;
+  height: 30px;
+}
+
+.selected-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b45309;
+  background-color: #fde68a;
+  padding: 2px 10px;
+  border-radius: 50px;
 }

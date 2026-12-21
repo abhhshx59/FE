@@ -8,7 +8,9 @@
 }
 
 .fl {
-  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 .Headtag {
   margin: 52px;
@@ -49,7 +51,9 @@
 }
 
 .L {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .R {
@@ -87,4 +91,10 @@
   width: 16px;
   height: 16px;
   flex-shrink: 0;
+}
+
+.address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }

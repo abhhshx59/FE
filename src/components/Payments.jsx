@@ -1,41 +1,55 @@
-import React from "react";
+import React, { useState } from "react";
 import "./Payments.css";
-import { MdPayments } from "react-icons/md";
-import PaymentOption from "./PaymentOption";
+import { MdPayments, MdOutlineQrCodeScanner } from "react-icons/md";
 import { HiOutlineCash } from "react-icons/hi";
-import { MdOutlineQrCodeScanner } from "react-icons/md";
 import { FaCreditCard } from "react-icons/fa";
 
+const paymentMethods = [
+  {
+    id: "cod",
+    label: "Cash on Delivery (COD)",
+    icon: <HiOutlineCash className="payment-icon" />,
+  },
+  {
+    id: "upi",
+    label: "UPI (Scan & Pay)",
+    icon: <MdOutlineQrCodeScanner className="payment-icon" />,
+  },
+  {
+    id: "card",
+    label: "Card / Net Banking",
+    icon: <FaCreditCard className="payment-icon" />,
+  },
+];
+
 export default function Payments() {
+  const [selectedPayment, setSelectedPayment] = useState("cod");
+
   return (
-    <div className="main">
+    <div className="payments-section">
       <div className="head">
-        <MdPayments />
-        <h3>Payment Method</h3>
+        <MdPayments className="payment-Icon" />
+        <h2>Payment Method</h2>
       </div>
 
       <div className="Options">
-        <div className="optn">
-          <input type="radio" name="paymentmode" />
-          <PaymentOption>
-            {<HiOutlineCash />}
-            Cash on Delivery (COD)
-          </PaymentOption>
-        </div>
-        <div className="optn">
-          <input type="radio" name="paymentmode" />
-          <PaymentOption>
-            <MdOutlineQrCodeScanner />
-            UPI (Scan & Pay)
-          </PaymentOption>
-        </div>{" "}
-        <div className="optn">
-          <input type="radio" name="paymentmode" />
-          <PaymentOption>
-            <FaCreditCard />
-            Card / Net Banking
-          </PaymentOption>
-        </div>
+        {paymentMethods.map((method) => {
+          const isSelected = selectedPayment === method.id;
+
+          return (
+            <div
+              key={method.id}
+              className={`optn ${isSelected ? "selected" : ""}`}
+              onClick={() => setSelectedPayment(method.id)}
+            >
+              <div className="optn-left">
+                {method.icon}
+                <span>{method.label}</span>
+              </div>
+              {isSelected && <span className="selected-badge">Selected</span>}
+            </div>
+          );
+        })}
       </div>
     </div>
   );
