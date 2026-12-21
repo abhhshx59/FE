@@ -26,9 +26,6 @@ export default function Hero() {
               <FaArrowRight />
             </span>
           </Button>
-          <Button onAction={() => navigate("/Menu")} variation="default">
-            View Menu
-          </Button>
         </div>
       </div>
       <div className="r">

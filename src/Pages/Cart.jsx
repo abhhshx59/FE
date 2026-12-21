@@ -18,7 +18,7 @@ export default function Cart() {
                 Looks like you haven't added anything to your cart yet.
               </p>
               <Link to="/Menu">
-                <button>Explore Menu</button>
+                <button> Explore Menu</button>
               </Link>
             </div>
           </div>
