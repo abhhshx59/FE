@@ -28,8 +28,9 @@ export default function CheckOut() {
                   <input type="radio" name="address" />
                   <AddressCard
                     label="P1"
-                    name="Abhishek"
+                    name="Gia Elza Joy"
                     street="Techgentsia Cherthala InfoPark"
+                    city="Alappuzha"
                     pincode="680680"
                     phone="+91 80897 70898"
                   ></AddressCard>
@@ -38,10 +39,11 @@ export default function CheckOut() {
                   <input type="radio" name="address" />
                   <AddressCard
                     label="Work"
-                    name="Avanthika"
+                    name="Avanthika Vinod"
                     street="Techgentsia Cherthala InfoPark"
-                    pincode="680680"
-                    phone="+91 9037503759"
+                    city="Alappuzha"
+                    pincode="688536"
+                    phone="+91 70129 89698"
                   ></AddressCard>
                 </div>
               </div>
