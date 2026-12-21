@@ -79,13 +79,6 @@ export default function CheckOut() {
           </div>
         </div>
       </div>
-      <div className="footer">
-        <p>&copy; 2024 Foodie Express. All rights reserved.</p>
-        <p>
-          Contact Us <br /> Email:foodiexpress@complaints.msc <br /> Phone: +91
-          9876543210
-        </p>
-      </div>
     </div>
   );
 }

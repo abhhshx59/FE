@@ -98,11 +98,8 @@ f.l {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 }
-
-.i5 a {}
-
 .mainHome {
-  background: linear-gradient(white, #e8eedf);
+  background: linear-gradient(white, #e5f0d6);
   padding: 3%;
 }
 

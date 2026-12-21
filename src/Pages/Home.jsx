@@ -5,6 +5,7 @@ import "./Home.css";
 import Hero from "../components/hero";
 import HomeExplore from "../components/HomeExplore";
 import "./Home.css";
+import { useEffect } from "react";
 
 export default function Home() {
   return (

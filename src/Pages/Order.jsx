@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { FaTag } from "react-icons/fa";
 import "./Offer.css";
+import Counter from "../components/Counter";
 
 const OFFER_TABS = ["All Offers", "Flat OFF"];
 
@@ -63,7 +64,9 @@ export default function Offer() {
         ))}
       </div>
 
-      <h2 className="offers-heading">{activeTab === "All Offers" ? "Flat OFF" : activeTab}</h2>
+      <h2 className="offers-heading">
+        {activeTab === "All Offers" ? "Flat OFF" : activeTab}
+      </h2>
 
       <div className="offers-grid">
         {visibleOffers.map((offer) => {
@@ -90,6 +93,8 @@ export default function Offer() {
           );
         })}
       </div>
+
+      <Counter />
     </div>
   );
 }

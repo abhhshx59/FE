@@ -3,9 +3,12 @@ import Burg from "../assets/menu.svg";
 import { Link, useNavigate } from "react-router-dom";
 import "./HomeExplore.css";
 import Button from "./Button";
+import { useEffect } from "react";
 
 export default function HomeExplore() {
   const navigate = useNavigate();
+
+
 
   return (
     <div className="hexplore">
