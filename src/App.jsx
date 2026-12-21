@@ -7,6 +7,7 @@ import Orders from "./Pages/Order";
 import Cart from "./Pages/Cart";
 import CheckOut from "./Pages/CheckOut";
 import Login from "./Pages/Lp";
+import Signup from "./Pages/signup";
 import Success from "./Pages/Success";
 import "./App.css";
 import AppLayout from "./components/layout/AppLayout";
@@ -32,6 +33,7 @@ function App() {
         </Route>
 
         <Route path="/Login" element={<Login />} />
+        <Route path="/Signup" element={<Signup />} />
       </Routes>
     </BrowserRouter>
   );

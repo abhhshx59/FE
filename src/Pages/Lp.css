@@ -6,7 +6,7 @@
   align-items: center;
   padding: 30px 80px;
 
-  /* Full page background image */
+  
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
     url("../assets/food.png");
@@ -16,7 +16,7 @@
   background-repeat: no-repeat;
 }
 
-/* Pop-up login card */
+
 .login_card {
   width: 100%;
   max-width: 480px;
@@ -33,20 +33,6 @@
   flex-direction: column;
   justify-content: center;
 
-  animation: popup 0.6s ease;
-}
-
-/* Pop-up animation */
-@keyframes popup {
-  from {
-    opacity: 0;
-    transform: scale(0.8);
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
 }
 
 .login_card h1 {

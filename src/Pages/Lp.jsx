@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./Lp.css";
 
+
 export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
 
@@ -20,7 +21,7 @@ export default function Login() {
         <form>
           <label>Email Address</label>
 
-          <input type="email" placeholder="Enter your email" required />
+          <input type="email" placeholder="Enter your email"  />
 
           <label>Password</label>
 
@@ -28,7 +29,7 @@ export default function Login() {
             <input
               type={showPassword ? "text" : "password"}
               placeholder="Enter your password"
-              required
+              
             />
 
             <span onClick={() => setShowPassword(!showPassword)}>
@@ -51,8 +52,9 @@ export default function Login() {
         </form>
 
         <p className="signup_text">
-          Don't have an account? <a href="#">Sign Up</a>
+       Don't have an account? <a href="/signup">Sign Up</a>
         </p>
+        
       </div>
     </div>
   );
