@@ -6,10 +6,33 @@ import { TiCreditCard } from "react-icons/ti";
 import { IoIosLock } from "react-icons/io";
 import Payments from "../components/Payments";
 import Button from "../components/Button";
-import AddressCard from "./AddressCard";
+import AddressCard from "../components/AddressCard";
+import { useState } from "react";
+
+const addresses = [
+  {
+    id: 1,
+    label: "Home",
+    name: "Abhishek",
+    street: "Near College Road, Pathamuttam",
+    city: "Kottayam",
+    pincode: "686532",
+    phone: "+91 98765 43210",
+  },
+  {
+    id: 2,
+    label: "Hostel / PG",
+    name: "Abhishek",
+    street: "Main Road, Chingavanam",
+    city: "Kottayam",
+    pincode: "686531",
+    phone: "+91 98765 43210",
+  },
+];
 
 export default function CheckOut() {
   const navigate = useNavigate();
+  const [selectedAddressId, setSelectedAddressId] = useState(1);
 
   return (
     <div className="main">
@@ -22,29 +45,17 @@ export default function CheckOut() {
               <div className="fl">
                 <div className="Delivery-head">
                   <FaLocationDot />
-                  <h3>Delivery Address</h3>
+                  <h2>Delivery Address</h2>
                 </div>
-                <div className="optn">
-                  <input type="radio" name="address" />
-                  <AddressCard
-                    label="P1"
-                    name="Gia Elza Joy"
-                    street="Techgentsia Cherthala InfoPark"
-                    city="Alappuzha"
-                    pincode="680680"
-                    phone="+91 80897 70898"
-                  ></AddressCard>
-                </div>
-                <div className="optn">
-                  <input type="radio" name="address" />
-                  <AddressCard
-                    label="Work"
-                    name="Avanthika Vinod"
-                    street="Techgentsia Cherthala InfoPark"
-                    city="Alappuzha"
-                    pincode="688536"
-                    phone="+91 70129 89698"
-                  ></AddressCard>
+                <div className="address-list">
+                  {addresses.map((addr) => (
+                    <AddressCard
+                      key={addr.id}
+                      {...addr}
+                      isSelected={selectedAddressId === addr.id}
+                      onSelect={() => setSelectedAddressId(addr.id)}
+                    />
+                  ))}
                 </div>
               </div>
               <div className="pt">

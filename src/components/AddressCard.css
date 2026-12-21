@@ -1,0 +1,74 @@
+.address-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px 20px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+  max-width: 420px;
+}
+
+.address-card:hover {
+  border-color: #f6a623;
+}
+
+.address-card.selected {
+  border-color: #f6a623;
+  background-color: #fff9f0;
+  box-shadow: 0 4px 12px rgba(246, 166, 35, 0.15);
+}
+
+.address-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.address-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #313030;
+}
+
+.selected-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b45309;
+  background-color: #fde68a;
+  padding: 2px 10px;
+  border-radius: 50px;
+}
+
+.address-name {
+  font-weight: 600;
+  margin: 4px 0;
+  color: #1f1f1f;
+}
+
+.address-text {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.address-phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #313030;
+}
+
+.address-icon,
+.phone-icon {
+  font-size: 14px;
+  color: #f6a623;
+}
