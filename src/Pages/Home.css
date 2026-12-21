@@ -1,4 +1,4 @@
-@font-face {
+ @font-face {
   font-family: "Google Sans";
   src: url("../../resources/fonts/GoogleSans.ttf") format("truetype");
   font-weight: 100 900;
@@ -11,22 +11,27 @@
   font-weight: 100 900;
   font-style: italic;
 }
+
 h1 {
   font-size: 45px;
-  color: #ff5e00;
+  color: #242522;
 }
+
 h2 {
   font-size: 20px;
-  color: #ff5e00;
+  color: #6fa83b;
 }
+
 h3 {
   font-size: 56px;
-  color: #333;
+  color: #242522;
 }
+
 p {
   font-size: 26px;
-  color: #666;
+  color: #62665b;
 }
+
 .l {
   text-align: left;
   margin: auto 0px;
@@ -36,6 +41,7 @@ p {
   width: 55px;
   height: 55px;
 }
+
 f.l {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -45,25 +51,45 @@ f.l {
   grid-template-columns: 1fr 1fr 1fr;
   gap: 125px;
   margin: 72px;
+  background-color: #242522;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+ .features .f1 img {
+  width: 55px;
+  height: 55px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+
+  filter: brightness(0) saturate(100%) invert(76%) sepia(52%) saturate(600%) hue-rotate(5deg) brightness(105%);
 }
 .features h3 {
   font-size: 28px;
+  color: #ffffff;
 }
+
 .features p {
   font-size: 20px;
   padding-top: 16px;
+  color: #d5d9cc;
 }
 .explore {
   font-size: 30px;
-  color: #4b220b;
+  color: #33372c;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
   margin: auto 4%;
 }
+
 .explore h4 {
   grid-column: 1 / -1;
   padding-bottom: 25px;
+  color: #242522;
 }
+
 .i1,
 .i2,
 .i3,
@@ -72,9 +98,11 @@ f.l {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
 }
-.i5 a {
-}
+
+.i5 a {}
+
 .mainHome {
-  background: linear-gradient(white, rgb(211, 223, 185));
+  background: linear-gradient(white, #e8eedf);
   padding: 3%;
 }
+

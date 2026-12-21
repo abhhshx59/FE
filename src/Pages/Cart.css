@@ -5,7 +5,7 @@ body {
   width: 100%;
   min-height: 70vh;
   padding: 30px 72px;
-  background: linear-gradient(white, rgb(230, 240, 173));
+  background: linear-gradient(white, rgb(211, 223, 185));
 }
 .cart_container {
   min-height: 400px;

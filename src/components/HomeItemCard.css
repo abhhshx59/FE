@@ -1,22 +1,25 @@
 .item-card {
-  background-color: #fdf6ec; /* Soft cream background */
+  background-color: #f2f7eb;
+  border: 1px solid #e0e9d7;
   border-radius: 16px;
   padding: 16px;
-  width: 210px;
-  height: 260px;
+  width: 100%;
+  height: 230px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(36, 37, 34, 0.08);
   cursor: pointer;
   transition: transform 0.2s ease;
   padding: 20px;
+  box-sizing: border-box;
 }
 
 .item-card:hover {
   transform: translateY(-4px);
+  background-color: #e8eedf;
 }
 
 .item-card img {
@@ -29,6 +32,7 @@
   margin: 0;
   font-size: 16px;
   font-weight: 700;
-  color: #1f1f1f;
+  color: #242522;
   text-align: center;
 }
+

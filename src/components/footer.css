@@ -3,7 +3,11 @@
   margin: auto 50px auto auto;
   color: #181818;
   padding: 75px 75px;
+  background: transparent;
+  width: 100%;
+  background-color: rgb(211, 223, 185);
 }
+
 .footer p {
   font-size: 18px;
 }

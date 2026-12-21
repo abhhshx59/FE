@@ -33,3 +33,7 @@
   padding: 0;
   font-family: "Google Sans", sans-serif;
 }
+.offers-layout .footer {
+  background: transparent !important;
+  background-color: transparent !important;
+}
