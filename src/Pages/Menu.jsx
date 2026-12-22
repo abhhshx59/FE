@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   FaSearch,
@@ -86,18 +86,50 @@ export default function Menu() {
   const [favorites, setFavorites] = useState({});
   const [cartCount, setCartCount] = useState(2);
 
+  const [isLoading, setIsLoading] = useState(false);
+  const [menuItems, setMenuItems] = useState([]);
+
+  useEffect(() => {
+    async function getFoodItems() {
+      try {
+        setLoading(true);
+        const response = await fetch(
+          `${import.meta.env.VITE_DIRECTUS_URL}/food-items`,
+          {
+            method: "GET",
+            headers: {
+              "Content-Type": "application/json",
+              // Authentication: `Bearer ${import.meta.env.VITE_DIRECTUS_TOKEN}`,
+            },
+          },
+        );
+
+        // console.log(response);
+
+        const foodItems = await response.json();
+        setMenuItems(foodItems.data);
+      } catch (error) {
+        console.log(error);
+      } finally {
+        setIsLoading(false);
+      }
+    }
+
+    getFoodItems();
+  }, []);
+
   const toggleFavorite = (id) => {
     setFavorites((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const filteredItems = MENU_ITEMS.filter((item) => {
-    const matchesCategory =
-      selectedCategory === "All Items" || item.category === selectedCategory;
-    const matchesSearch = item.name
-      .toLowerCase()
-      .includes(searchQuery.trim().toLowerCase());
-    return matchesCategory && matchesSearch;
-  });
+  // const filteredItems = MENU_ITEMS.filter((item) => {
+  //   const matchesCategory =
+  //     selectedCategory === "All Items" || item.category === selectedCategory;
+  //   const matchesSearch = item.name
+  //     .toLowerCase()
+  //     .includes(searchQuery.trim().toLowerCase());
+  //   return matchesCategory && matchesSearch;
+  // });
 
   return (
     <div className="menu-page">
@@ -135,50 +167,55 @@ export default function Menu() {
         </aside>
 
         <section className="menu-grid">
-          {filteredItems.map((item) => (
-            <article className="food-card" key={item.id}>
-              <div className="card-top">
-                <button
-                  type="button"
-                  className={favorites[item.id] ? "fav-btn liked" : "fav-btn"}
-                  onClick={() => toggleFavorite(item.id)}
-                  aria-label={`Favorite ${item.name}`}
-                >
-                  <FaHeart />
-                </button>
-              </div>
-
-              <Link
-                to="/ProductDetails"
-                state={{ product: item }}
-                className="food-link"
-              >
-                <div className="food-img-wrap">
-                  <img src={item.img} alt={item.name} />
+          {isLoading ? (
+            <p className="food-price">Loading food items....</p>
+          ) : (
+            menuItems?.map((item) => (
+              <article className="food-card" key={item.id}>
+                <div className="card-top">
+                  <button
+                    type="button"
+                    className={favorites[item.id] ? "fav-btn liked" : "fav-btn"}
+                    onClick={() => toggleFavorite(item.id)}
+                    aria-label={`Favorite ${item.name}`}
+                  >
+                    <FaHeart />
+                  </button>
                 </div>
 
-                <h3 className="food-name">{item.name}</h3>
-              </Link>
-              <p className="food-rating">
-                <FaStar className="star-icon" />
-                <span>
-                  {item.rating} ({item.reviews})
-                </span>
-              </p>
-
-              <div className="card-bottom">
-                <span className="food-price">₹{item.price}</span>
-                <button
-                  type="button"
-                  className="add-btn"
-                  onClick={() => setCartCount((c) => c + 1)}
-                  aria-label={`Add ${item.name} to cart`}
+                <Link
+                  to="/ProductDetails"
+                  state={{ product: item }}
+                  className="food-link"
                 >
-                  <FaPlus />
-                </button>
-              </div>
-            </article>
-          ))}
+                  <div className="food-img-wrap">
+                    <img src={item.image} alt={item.name} />
+                  </div>
+
+                  <h3 className="food-name">{item.name}</h3>
+                </Link>
+                <p className="food-rating">
+                  <FaStar className="star-icon" />
+                  <span>
+                    {/* {item.rating} ({item.reviews}) */}
+                    {item.restaurant?.rating}
+                  </span>
+                </p>
+
+                <div className="card-bottom">
+                  <span className="food-price">₹{item.price}</span>
+                  <button
+                    type="button"
+                    className="add-btn"
+                    onClick={() => setCartCount((c) => c + 1)}
+                    aria-label={`Add ${item.name} to cart`}
+                  >
+                    <FaPlus />
+                  </button>
+                </div>
+              </article>
+            ))
+          )}
         </section>
       </div>
     </div>
