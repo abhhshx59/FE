@@ -10,6 +10,7 @@ import {
 } from "react-icons/fa";
 import "./menu.css";
 import SearchButton from "../components/SearchButton";
+import Loader from "../components/ui/Loader";
 
 const CATEGORIES = [
   "All Items",
@@ -92,7 +93,7 @@ export default function Menu() {
   useEffect(() => {
     async function getFoodItems() {
       try {
-        setLoading(true);
+        setIsLoading(true);
         const response = await fetch(
           `${import.meta.env.VITE_DIRECTUS_URL}/food-items`,
           {
@@ -168,8 +169,11 @@ export default function Menu() {
 
         <section className="menu-grid">
           {isLoading ? (
-            <p className="food-price">Loading food items....</p>
+
+            
+            <Loader />
           ) : (
+            // <p className="food-price">Loading food items....</p>
             menuItems?.map((item) => (
               <article className="food-card" key={item.id}>
                 <div className="card-top">
